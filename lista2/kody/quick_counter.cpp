@@ -55,6 +55,7 @@ void quicksort(int*& tab, int left, int right){
         }
         ++i;
         ++assignment;
+        ++comparison;
     }
     q_swap(tab[a], tab[x]);
     ++comparison;
@@ -102,6 +103,7 @@ void quicksort3(int*& tab, int left, int right){
         }
         i++;
         ++assignment;
+        ++comparison;
     }
     q_swap(tab[x], tab[a]);
     q_swap(tab[y], tab[b]);
@@ -127,8 +129,8 @@ int main(){
             tab[i] = rand() % INT_MAX;
         }
 
-        quicksort(tab, 0, n - 1);
-        //quicksort3(tab, 0, n - 1);
+        //quicksort(tab, 0, n - 1);
+        quicksort3(tab, 0, n - 1);
 
         /*for (int i = 0; i < n; ++i){
             cout << tab[i] << " ";
