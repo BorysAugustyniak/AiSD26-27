@@ -28,6 +28,7 @@ void heapsort(int*& tab, int size){
     }
 }
 
+//modyfikacja heapsorta
 void heapify3(int*& tab, int size, int root){
     int left   = 3 * root + 1;
     int middle = 3 * root + 2;
@@ -64,6 +65,7 @@ int main(){
         cin >> tab[i];
     }
 
+    //heapsort(tab, n);
     heapsort3(tab, n);
 
     for (int i = 0; i < n; ++i){

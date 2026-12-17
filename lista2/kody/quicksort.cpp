@@ -1,4 +1,6 @@
 #include <iostream>
+#include <cstdlib>
+#include <ctime>
 
 using namespace std;
 
@@ -51,6 +53,7 @@ void quicksort(int*& tab, int left, int right){
     if (a + 1 < right) quicksort(tab, a + 1, right);
 }
 
+//modyfikacja quicksorta
 void quicksort3(int*& tab, int left, int right){
     int a = left;
     int i = left;
@@ -93,6 +96,7 @@ int main(){
         cin >> tab[i];
     }
 
+    //quicksort(tab, 0, n - 1);
     quicksort3(tab, 0, n - 1);
 
     for (int i = 0; i < n; ++i){
